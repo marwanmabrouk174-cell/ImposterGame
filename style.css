@@ -1,0 +1,154 @@
+/* ================== إعدادات عامة ================== */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+}
+
+body {
+  background: #0f0c29; /* خلفية متدرجة غامقة */
+  background: linear-gradient(to bottom, #24243e, #302b63, #0f0c29);
+  color: #f0f0f0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  overflow-x: hidden;
+}
+
+#app {
+  width: 90%;
+  max-width: 450px;
+  background: rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(10px); /* تأثير الزجاج الضبابي */
+  padding: 30px;
+  border-radius: 24px;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.5);
+}
+
+/* ================== التحكم في الشاشات ================== */
+.screen {
+  display: none;
+  animation: fadeIn 0.4s ease-out;
+}
+
+.screen.active {
+  display: block;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* ================== العناوين والنصوص ================== */
+h1 {
+  font-size: 2.2rem;
+  margin-bottom: 20px;
+  color: #ff9800;
+  text-shadow: 0 0 10px rgba(255, 152, 0, 0.3);
+}
+
+h2 {
+  margin-bottom: 15px;
+  font-weight: 500;
+}
+
+p {
+  margin-bottom: 20px;
+  line-height: 1.6;
+  color: #ccc;
+}
+
+/* ================== المدخلات (Inputs) ================== */
+input, select, textarea {
+  width: 100%;
+  padding: 14px;
+  margin-bottom: 15px;
+  border-radius: 12px;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  background: rgba(0, 0, 0, 0.2);
+  color: #fff;
+  font-size: 1rem;
+  outline: none;
+  transition: 0.3s;
+}
+
+input:focus, select:focus, textarea:focus {
+  border-color: #ff9800;
+  background: rgba(0, 0, 0, 0.4);
+}
+
+textarea {
+  height: 100px;
+  resize: none;
+}
+
+/* ================== الأزرار (Buttons) ================== */
+button {
+  width: 100%;
+  padding: 16px;
+  border: none;
+  border-radius: 12px;
+  background: linear-gradient(45deg, #ff9800, #f44336);
+  color: white;
+  font-size: 1.1rem;
+  font-weight: bold;
+  cursor: pointer;
+  transition: transform 0.2s, box-shadow 0.2s;
+  margin-top: 10px;
+}
+
+button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 5px 15px rgba(244, 67, 54, 0.4);
+}
+
+button:active {
+  transform: translateY(0);
+}
+
+/* زر إضافي بلون مختلف (لو حبيت) */
+#nextBtn {
+  background: linear-gradient(45deg, #4caf50, #087f23);
+}
+
+/* ================== العناصر الخاصة باللعبة ================== */
+#roleResult {
+  margin: 20px 0;
+  padding: 20px;
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 15px;
+  border-left: 5px solid #ff9800;
+}
+
+#roleResult img {
+  margin-top: 10px;
+  border-radius: 10px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+}
+
+.score {
+  background: rgba(255, 255, 255, 0.08);
+  margin: 8px 0;
+  padding: 12px 20px;
+  border-radius: 10px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 0.95rem;
+}
+
+/* تحسين شكل القائمة المنسدلة */
+select option {
+  background: #24243e;
+  color: white;
+}
+
+hr {
+  margin: 20px 0;
+  border: 0;
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+}
